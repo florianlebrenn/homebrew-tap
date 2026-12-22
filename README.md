@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/flo-cli-dark.svg">
+    <img src="assets/flo-cli-light.svg" alt="flo" width="320">
+  </picture>
+</p>
+
 # florianlebrenn/homebrew-tap
 
 Homebrew formulas for Florian LE BRENN's tools, on macOS and Linux.
