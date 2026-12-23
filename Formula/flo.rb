@@ -1,25 +1,25 @@
 class Flo < Formula
   desc "Command-line client for Florian LE BRENN's portfolio API (florianlebrenn.fr)"
   homepage "https://florianlebrenn.fr"
-  version "0.2.2"
+  version "0.2.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/florianlebrenn/flo/releases/download/v0.2.2/flo-aarch64-apple-darwin.tar.xz"
-      sha256 "866f971a1cc38d39604042ce1c042e0b5373f22bdad089d0a6032fd4466654c3"
+      url "https://github.com/florianlebrenn/flo/releases/download/v0.2.3/flo-aarch64-apple-darwin.tar.xz"
+      sha256 "e7b0ebe08d6dee1627fd62f660c326d61621dcaf973c274cfbe1b95baec5715e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/florianlebrenn/flo/releases/download/v0.2.2/flo-x86_64-apple-darwin.tar.xz"
-      sha256 "424c90fc46ada404bfe4646ca7be37e090b1818e2972a9269f9b6967595f3a66"
+      url "https://github.com/florianlebrenn/flo/releases/download/v0.2.3/flo-x86_64-apple-darwin.tar.xz"
+      sha256 "39e6b1263b9fe902611b55cd7e4ba19372950f2420206ad1609d2b5f7a9c82b2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/florianlebrenn/flo/releases/download/v0.2.2/flo-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "b240bc807d72075cf96ead39c79df3a2fc0de28ab27219970a1efc43ccf96026"
+      url "https://github.com/florianlebrenn/flo/releases/download/v0.2.3/flo-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "bec40b523451d99ea9f5f54fae7db405679e978abe792a491518863bd64ce684"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/florianlebrenn/flo/releases/download/v0.2.2/flo-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "4489997c82bfcc7c83db3216b2ac45b65eeab6b26964ff76f8d466693e8a51c7"
+      url "https://github.com/florianlebrenn/flo/releases/download/v0.2.3/flo-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "780f306bd621937b1b5254111c20fc5173ccf007973fdaf70b9b800892c445f2"
     end
   end
   license "Apache-2.0"
